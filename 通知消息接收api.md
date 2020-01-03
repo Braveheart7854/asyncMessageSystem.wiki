@@ -9,6 +9,7 @@
     uid : int 用户id
     type : int 消息类型
     data : string 消息内容
+    time : string 消息产生时间
 ### 发送方式：###
     post
     
